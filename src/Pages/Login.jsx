@@ -39,12 +39,13 @@ function Login() {
               placeholder="Enter your password"
             />
           </div>
-          <button
+         <Link to="/officialpage"> <button
             type="submit"
             className="w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600 font-semibold"
-          ><Link to="/officialpage">
-            Login</Link>
+          >
+            Login
           </button>
+          </Link>
         </form>
       </div>
     </div>

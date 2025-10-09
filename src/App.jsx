@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import 'leaflet/dist/leaflet.css';
+
 import { useEffect } from 'react'
 import { Route ,BrowserRouter,Routes,Link } from 'react-router-dom'
 import './App.css'
@@ -9,6 +11,7 @@ import Announcment from './Pages/Announcment'
 import Home from './Pages/Home'
 import About from './components/About'
 import Helpdesk from './Pages/Helpdesk'
+import SignIn from "./Pages/SignIn"; 
 import Login from './Pages/Login'
 import ProblemSubmit from './Pages/ProblemSubmit'
 import PublicLogin from "./Pages/PublicLogin"
@@ -26,10 +29,13 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/announcement" element={<Announcment />} />
         <Route path="/helpdesk" element={<Helpdesk />} />
+         <Route path="/signin" element={<SignIn />} />
         <Route path="/login" element={<Login />} />
+        
         <Route path="/publiclogin" element={<PublicLogin />} />
         <Route path='/problemsubmit' element={<ProblemSubmit/>}></Route>
         <Route path='/officialpage' element={<OfficialPage />}></Route>
+        
       </Routes>
     </BrowserRouter>
 

@@ -20,7 +20,8 @@ function Login() {
           <div>
             <label className="block mb-2 font-semibold">Email</label>
             <input
-              type="email"
+              onChange={(e) => setEmail(e.target.value)} 
+               type="email"
              
               value={email}
           
@@ -32,6 +33,8 @@ function Login() {
             <label className="block mb-2 font-semibold">Password</label>
             <input
               type="password"
+               onChange={(e) => setPassword(e.target.value)}
+             
               
               value={password}
            
@@ -39,12 +42,13 @@ function Login() {
               placeholder="Enter your password"
             />
           </div>
-          <button
+         <Link to="/problemsubmit"> <button
             type="submit"
             className="w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600 font-semibold"
-          ><Link to="/problemsubmit">
-            Login</Link>
+          >
+            Login
           </button>
+          </Link>
         </form>
       </div>
     </div>
