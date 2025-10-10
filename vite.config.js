@@ -5,7 +5,7 @@ export default defineConfig({
     tailwindcss(),
   ],
   server: {
-    allowedHosts: ['24eeed0a2af0.ngrok-free.app']
+    allowedHosts: ['26f01fc8fa26.ngrok-free.app']
   }
 
 })

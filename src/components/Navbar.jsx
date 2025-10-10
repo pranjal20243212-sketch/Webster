@@ -27,13 +27,6 @@ function Navbar() {
             <Link to="/helpdesk">HelpDesk</Link>
           </li>
          
-           <li className="hover:text-[#c2daff] transition-all">
-            <Link to="/signin">
-            <button className="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded">
-            Sign In
-           </button>
-          </Link>
-          </li>
 
           
         </ul>

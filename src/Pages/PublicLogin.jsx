@@ -49,6 +49,11 @@ function Login() {
             Login
           </button>
           </Link>
+           <Link to="/signin">
+                      <button className="bg-blue-500 w-full my-3 hover:bg-blue-600  text-white font-semibold py-2 px-4 rounded">
+                      Sign In
+                     </button>
+                    </Link>
         </form>
       </div>
     </div>
