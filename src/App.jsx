@@ -18,6 +18,14 @@ import PublicLogin from "./Pages/PublicLogin"
 import OfficialPage from './Pages/OfficialPage'
 
 
+
+// ProtectedRoute wrapper to allow only logged-in users without changing UI
+function ProtectedRoute({ children }) {
+  const token = localStorage.getItem("token");
+  if (!token) return <PublicLogin />; // show login UI if not authenticated
+  return children;
+}
+
 function App() {
 
 
@@ -33,8 +41,8 @@ function App() {
         <Route path="/login" element={<Login />} />
         
         <Route path="/publiclogin" element={<PublicLogin />} />
-        <Route path='/problemsubmit' element={<ProblemSubmit/>}></Route>
-        <Route path='/officialpage' element={<OfficialPage />}></Route>
+        <Route path='/problemsubmit' element={<ProtectedRoute><ProblemSubmit/></ProtectedRoute>}></Route>
+        <Route path='/officialpage' element={<ProtectedRoute><OfficialPage /></ProtectedRoute>}></Route>
         
       </Routes>
     </BrowserRouter>
